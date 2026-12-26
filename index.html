@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <meta name="theme-color" content="#191d2b">
+
+    <title>The Light You Left On</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <script src="./script.js" defer></script>
+
+</head>
+
+<body data-chapter="0">
+
+    <header class="topbar">
+
+        <span class="brand">The Light You Left On.</span>
+
+        <details class="sound-panel" id="sound-panel" hidden>
+
+            <summary aria-label="Music controls">♫</summary>
+
+            <div class="sound-controls">
+
+                <span id="music-status" aria-live="polite">Soundtrack</span>
+
+                <div class="track-controls">
+
+                    <button type="button" id="previous-song"
+                            aria-label="Previous song" title="Previous song">⏮</button>
+
+                    <button type="button" id="play-pause">Play</button>
+
+                    <button type="button" id="next-song"
+                            aria-label="Next song" title="Next song">⏭</button>
+
+                </div>
+
+                <button id="mute">Mute</button>
+
+                <input type="range"
+                       id="volume"
+                       min="0"
+                       max="1"
+                       step="0.05"
+                       value="0.35"
+                       aria-label="Music volume">
+
+            </div>
+
+        </details>
+
+    </header>
+
+    <main id="experience">
+
+        <!-- OPENING -->
+
+        <section class="scene opening active" data-scene="0">
+
+            <div class="house-world" aria-hidden="true">
+
+                <div class="moon"></div>
+
+                <div class="star star-one"></div>
+                <div class="star star-two"></div>
+                <div class="star star-three"></div>
+
+                <div class="mountain mountain-back"></div>
+
+                <div class="mountain mountain-front"></div>
+
+                <div class="house" id="house">
+
+                    <div class="chimney"></div>
+
+                    <div class="roof"></div>
+
+                    <div class="house-wall">
+
+                        <div class="house-window window-left">
+                            <span></span>
+                        </div>
+
+                        <div class="house-window window-right">
+                            <span></span>
+                        </div>
+
+                        <div class="house-door">
+                            <span></span>
+                        </div>
+
+                    </div>
+
+                    <div class="door-light"></div>
+
+                </div>
+
+                <div class="ground"></div>
+
+            </div>
+
+            <div class="opening-text">
+
+                <p class="eyebrow">For my forever Sis</p>
+
+                <h1>
+                    Some people<br>
+                    are <em>places.</em>
+                </h1>
+
+                <p>
+                    You have always been mine.
+                </p>
+
+                <button class="primary-button" id="enter">
+
+                    <span class="light-icon"></span>
+
+                    Turn on the light
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 01: MY SAFE PLACE -->
+
+        <section class="scene split-scene" data-scene="1" hidden>
+
+            <div class="visual window-scene" id="window-scene">
+
+                <div class="window-frame">
+
+                    <div class="photo-surface">
+
+                        <img id="portrait"
+                             alt="A photograph of my sister">
+
+                    </div>
+
+                    <div class="window-cross"></div>
+
+                </div>
+
+                <div class="curtain curtain-left"></div>
+
+                <div class="curtain curtain-right"></div>
+
+                <div class="window-caption">
+                    You, always.
+                </div>
+
+            </div>
+
+            <div class="scene-copy">
+
+                <p class="eyebrow">My safe place</p>
+
+                <h2>
+                    Before I understood love,
+                    <em>I knew you.</em>
+                </h2>
+
+                <p>
+                    There was a time when the world felt bigger
+                    than I could understand.
+                </p>
+
+                <p>
+                    Somehow, being with you always made it
+                    feel a little smaller, warmer, and safer.
+                </p>
+
+                <button class="outline-button" id="open-curtains">
+
+                    Let the light in
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 02: TIME KEPT MOVING -->
+
+        <section class="scene split-scene" data-scene="2" hidden>
+
+            <div class="visual comparison-scene">
+
+                <div class="comparison" id="comparison">
+
+                    <div class="comparison-photo now-photo">
+
+                        <img id="now-photo"
+                             alt="A recent photograph">
+
+                    </div>
+
+                    <div class="comparison-photo then-photo">
+
+                        <img id="then-photo"
+                             alt="A childhood photograph">
+
+                    </div>
+
+                    <span class="comparison-label then-label">
+                        Then
+                    </span>
+
+                    <span class="comparison-label now-label">
+                        Now
+                    </span>
+
+                    <div class="comparison-divider">
+
+                        <span>‹ ›</span>
+
+                    </div>
+
+                    <input type="range"
+                           id="time-slider"
+                           min="0"
+                           max="100"
+                           value="50"
+                           aria-label="Compare childhood and today">
+
+                </div>
+
+                <p class="visual-caption">
+
+                    Move the slider to travel through time.
+
+                </p>
+
+            </div>
+
+            <div class="scene-copy">
+
+                <p class="eyebrow">Time kept moving</p>
+
+                <h2>
+                    I grew older.<br>
+                    <em>Your love stayed.</em>
+                </h2>
+
+                <p>
+                    Years passed. I changed. I grew into someone
+                    different from the little kid you once raised.
+                </p>
+
+                <p>
+                    But somewhere inside me, that little version
+                    of myself still exists.
+                </p>
+
+                <p class="emotional-line">
+                    And he'll always be grateful for you.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 03: GRATITUDE RADIO -->
+
+        <section class="scene split-scene" data-scene="3" hidden>
+
+            <div class="visual frequency-scene">
+
+                <div class="radio">
+
+                    <div class="radio-top">
+
+                        <span>From me to you</span>
+
+                        <span class="radio-light"></span>
+
+                    </div>
+
+                    <div class="radio-speaker"></div>
+
+                    <div class="radio-display">
+
+                        <span id="frequency-number">01</span>
+
+                        <p id="frequency-message"
+                           aria-live="polite">
+                        </p>
+
+                    </div>
+
+                    <div class="radio-frequency">
+
+                        <div class="frequency-line"></div>
+
+                        <input type="range"
+                               id="frequency-slider"
+                               min="0"
+                               max="5"
+                               value="0"
+                               step="1"
+                               aria-label="Tune through gratitude messages">
+
+                        <div class="frequency-ticks">
+
+                            <span>01</span>
+                            <span>02</span>
+                            <span>03</span>
+                            <span>04</span>
+                            <span>05</span>
+                            <span>06</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="radio-bottom">
+
+                        <button id="previous-frequency"
+                                aria-label="Previous message">
+
+                            ‹
+
+                        </button>
+
+                        <div class="radio-knob">
+
+                            <span></span>
+
+                        </div>
+
+                        <button id="next-frequency"
+                                aria-label="Next message">
+
+                            ›
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <p class="visual-caption">
+
+                    Tune into another message.
+
+                </p>
+
+            </div>
+
+            <div class="scene-copy">
+
+                <p class="eyebrow">A frequency only we know</p>
+
+                <h2>
+
+                    Things I never say <em>enough.</em>
+
+                </h2>
+
+                <p>
+                    Six little things I've carried with me
+                    through the years.
+                </p>
+
+                <p>
+                    Not because I forgot to say them,
+                    but because sometimes words never
+                    quite feel like enough.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 04: PRIVATE PHOTO CINEMA -->
+
+        <section class="scene cinema-scene" data-scene="4" hidden>
+
+            <div class="cinema-heading">
+
+                <p class="eyebrow">Our private cinema</p>
+
+                <h2>
+
+                    Some days <em>never leave us.</em>
+
+                </h2>
+
+            </div>
+
+            <div class="cinema">
+
+                <div class="cinema-top">
+
+                    <span>Moments of us</span>
+
+                    <span id="film-count">01 / 06</span>
+
+                </div>
+
+                <button class="cinema-screen"
+                        id="cinema-screen"
+                        aria-label="Expand photograph">
+
+                    <img id="film-photo" alt="">
+
+                    <span class="expand-icon">↗</span>
+
+                </button>
+
+                <div class="cinema-controls">
+
+                    <button id="previous-film"
+                            aria-label="Previous photo">
+
+                        ‹
+
+                    </button>
+
+                    <p id="film-caption"></p>
+
+                    <button id="next-film"
+                            aria-label="Next photo">
+
+                        ›
+
+                    </button>
+
+                </div>
+
+                <div class="film-dots" id="film-dots"></div>
+
+            </div>
+
+            <p class="visual-caption">
+
+                Swipe through the memories.
+
+            </p>
+
+        </section>
+
+        <!-- CHAPTER 05: PERSONAL LETTER -->
+
+        <section class="scene letter-scene" data-scene="5" hidden>
+
+            <div class="letter-content">
+
+                <p class="eyebrow">What I never told you</p>
+
+                <h2>
+
+                    If I could tell you <em>one thing.</em>
+
+                </h2>
+
+                <div class="letter-line"></div>
+
+                <p class="salutation">
+
+                    Dear <span data-sister-name>Sis</span>,
+
+                </p>
+
+                <p>
+                    I don't think I say it enough, but so much
+                    of who I am today is because of you.
+                </p>
+
+                <p>
+                    You were never just my cousin sister.
+                    You were someone who raised me, cared for me,
+                    guided me, and made my childhood feel like home.
+                </p>
+
+                <p>
+                    When I was younger, I probably didn't understand
+                    how much you did for me. But as I grow older,
+                    I realize how lucky I am to have had you by my side.
+                </p>
+
+                <p>
+                    Thank you for your patience, your sacrifices,
+                    your kindness, and all the little things that may
+                    have seemed ordinary to you but meant everything to me.
+                </p>
+
+                <p>
+                    I hope life gives you back all the happiness
+                    and love you've given me throughout the years.
+                </p>
+
+                <p>
+                    I hope this new chapter of your life brings you
+                    peace, beautiful memories, good health,
+                    and everything your heart wishes for.
+                </p>
+
+                <p>
+                    No matter how old I get or where life takes me,
+                    a part of me will always be the little kid you raised.
+                </p>
+
+                <p>
+
+                    Happy birthday,
+
+                    <span data-sister-name>Sis</span>.
+
+                </p>
+
+                <p>I'm forever grateful for you.</p>
+
+                <div class="letter-signature">
+
+                    With all my love,<br>
+
+                    <span id="brother-name">
+
+                        Your little brother
+
+                    </span> ♡
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CHAPTER 06: SUNRISE FINALE -->
+
+        <section class="scene dawn-scene"
+                 id="dawn-scene"
+                 data-scene="6"
+                 hidden>
+
+            <div class="dawn-landscape" aria-hidden="true">
+
+                <div class="sun" id="sun"></div>
+
+                <div class="dawn-hill hill-back"></div>
+
+                <div class="dawn-hill hill-front"></div>
+
+                <div class="sunlight"></div>
+
+            </div>
+
+            <div class="dawn-content">
+
+                <p class="eyebrow" id="birthday-date"></p>
+
+                <h2>
+
+                    A new morning.<br>
+
+                    <em>A new chapter.</em>
+
+                </h2>
+
+                <p>
+                    Today, may the world give you back
+                    a little of the warmth you've given me.
+                </p>
+
+                <button class="primary-button" id="bring-dawn">
+
+                    Bring in the morning
+
+                </button>
+
+                <div id="birthday-message" hidden>
+
+                    <p class="final-quote">
+                        If I had the chance to live my life all over again,
+                        I would still want you to be the sister who raised me.
+                    </p>
+
+                    <h2>
+
+                        Happy Birthday,<br>
+
+                        <em data-sister-name>Sis</em>.
+
+                    </h2>
+
+                    <p>
+
+                        Thank you for being my first home.
+
+                    </p>
+
+                    <button class="outline-button" id="restart">
+
+                        Relive our little journey
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JOURNEY NAVIGATION -->
+
+    <nav class="journey-navigation"
+         id="journey-navigation"
+         aria-label="Chapter navigation"
+         hidden>
+
+        <button id="back"
+                class="navigation-button"
+                aria-label="Previous chapter">
+
+            ←
+
+        </button>
+
+        <div class="journey-progress">
+
+            <span id="chapter-label">
+
+                My safe place
+
+            </span>
+
+            <div class="progress-track">
+
+                <span id="chapter-progress"></span>
+
+            </div>
+
+        </div>
+
+        <button id="forward"
+                class="navigation-button"
+                aria-label="Next chapter">
+
+            →
+
+        </button>
+
+    </nav>
+
+    <!-- FULLSCREEN PHOTOGRAPH -->
+
+    <dialog id="photo-dialog">
+
+        <button id="close-photo"
+                aria-label="Close photograph">
+
+            ×
+
+        </button>
+
+        <img id="expanded-photo" alt="">
+
+        <p id="expanded-caption"></p>
+
+    </dialog>
+
+    <!-- BACKGROUND MUSIC -->
+
+    <audio id="soundtrack" preload="none"></audio>
+
+</body>
+
+</html>
